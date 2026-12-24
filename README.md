@@ -80,4 +80,6 @@ Windows 绝对路径也可以写成 `--engine "D:/Games/Stronghold-Protocol"`。
 
 仓库的 `stage-5/` 与该 ZIP 解压后的内容一致。[包内清单](stage-5/manifest.json)记录了除清单自身之外全部 947 个文件的 SHA-256。
 
-本项目是非官方同人研究项目，含游戏数据的发布包供学习、研究和个人非商业使用。《明日方舟》的名称、角色与游戏数据归相应权利人所有。本仓库中由作者独立享有版权且未另行授权的内容采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)；随包引擎代码按上游 [GPL-3.0-or-later](stage-5/engine/v0.4.0/LICENSE) 发布。使用或再分发时请同时参阅[引擎版权与使用声明](stage-5/engine/v0.4.0/NOTICE.md)、[第三方声明](stage-5/engine/v0.4.0/THIRD-PARTY-NOTICES.md)和[阵容攻略数据署名](stage-5/players/win80/GUIDES-LICENSE.txt)。
+本项目是非官方同人研究项目，含游戏数据的发布包供学习、研究和个人非商业使用。《明日方舟》的名称、角色与游戏数据归相应权利人所有。本仓库中由作者独立享有版权且未另行授权的内容采用 [GNU Affero General Public License v3.0 only (AGPL-3.0-only)](LICENSE)；随包引擎代码按上游 [GPL-3.0-or-later](stage-5/engine/v0.4.0/LICENSE) 发布。使用或再分发时请同时参阅[引擎版权与使用声明](stage-5/engine/v0.4.0/NOTICE.md)、[第三方声明](stage-5/engine/v0.4.0/THIRD-PARTY-NOTICES.md)和[阵容攻略数据署名](stage-5/players/win80/GUIDES-LICENSE.txt)。
+
+Copyright (c) 2026 迷迭香的终端
